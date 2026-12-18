@@ -12,7 +12,7 @@
 
 <br>
 
-<p><em>AI 工具重度依赖</em></p>
+<p><em> Agent 真好用 | AI 重度依赖 </em></p>
 <p><em>满招损，谦受益。</em></p>
 
 </div>
@@ -26,21 +26,21 @@
 
 ## 简介
 
-- 网名 w1ndys，网络空间安全专业
-- 做校园自动化、QQ 机器人，以及 AI Agent / Skill 落地
-- 上大学是打CTF的，现在不打了，虽没学到什么深技术却打过不少比赛
-- 现在更多时间花在工具和产品上
+- w1ndys，网络空间安全专业
+- 常活跃于校园工具、QQ 机器人社区生态
+- 上大学是打 CTF 的，退役选手，虽不是强项，但也拿过几个国奖
+- 希望更多学习产品、技术、AI 提效相关知识
 
 ## 随笔
 
-- 从解决身边的刚需开始：教务、抢课、评教、空教室、成绩提醒。能用上，就值得写。
-- 机器人这条线走了很久，初中时第一次接触酷Q，就幻想着能自己写机器人，到 NapCat + Python 框架，再到 Go / 官方 Bot，现在主要写 AstrBot 插件
-- 最近在学 Agent。Skill、MCP 这类 Agent 基建工具，都是把「会写脚本」变成「能被模型调用」
-- 工具会过时，抓问题的习惯不会。能解决实际问题，比堆技术栈更重要
-
+- 教务、抢课、评教、空教室、成绩提醒
+- 初中时第一次接触酷Q，就幻想着能自己写机器人，到 NapCat + Python 框架，再到 Go / 官方 Bot，现在主要写 AstrBot 插件
+- 最近在学对客沟通技能
+- 时代在进步，积极拥抱新事物
+ 
 ## 技术栈 & 工具
 
-日常以 **Python / Go** 写后端、爬虫和自动化，**Vue / React + antd + Tailwind** 做前端；机器人围绕 **OneBot / NapCat / AstrBot**；近期重心在 **AI Agent、Skill / MCP** 和校园服务落地。部署多用 **Docker、Vercel、GitHub Actions**。
+后端 **Python / Go** 为主，前端 **React + Tailwind** 为主；机器人围绕 **OneBot / NapCat / AstrBot**
 
 ### 语言
 
@@ -56,7 +56,7 @@
 
 ### 机器人 / Agent
 
-AstrBot · OneBot · NapCat
+AstrBot · OneBot · NapCat · SnowLuma · QQ official bot
 
 ### 开发与部署
 
