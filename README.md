@@ -69,31 +69,31 @@ AstrBot · OneBot · NapCat · SnowLuma · QQ official bot
 
 | 项目 | 简介 | 栈 |
 | --- | --- | --- |
-| [pi-open-in-vscode](https://github.com/w1ndys/pi-open-in-vscode) | PI-Desktop 插件：用 VS Code 打开当前工作目录 | JS |
-| [astrbot_plugin_codex_reset](https://github.com/w1ndys/astrbot_plugin_codex_reset) | 轮询 Codex 额度重置，推到 OneBot 群 | Python / AstrBot |
-| [ai-kit](https://github.com/w1ndys/ai-kit) | 自用文档、Skill 与 Prompt 合集 | Skill |
-| [astrbot_plugin_w1ndys_rules](https://github.com/w1ndys/astrbot_plugin_w1ndys_rules) | 群规：关键词、违禁词、欢迎语、入群验证、邀请树 | Python / AstrBot |
-| [astrbot_plugin_qq_agent](https://github.com/w1ndys/astrbot_plugin_qq_agent) | 自然语言管 QQ 群 / 好友 / 精华 / OCR / 语音转写 | Python / OneBot |
-| [easy-qfnu-skill](https://github.com/w1ndys/easy-qfnu-skill) | 曲奇教务 Skill：公告、成绩、课表、新生题库（只读） | Python |
-| [palworld-breeding-planner](https://github.com/w1ndys/palworld-breeding-planner) | 幻兽帕鲁配种规划：规则引擎 + CLI / MCP / 本地 API | TypeScript |
-| [w1ndys-bot-official](https://github.com/w1ndys/w1ndys-bot-official) | QQ 官方机器人插件式开发框架 | TypeScript |
-| [w1ndys-bot-onebot](https://github.com/w1ndys/w1ndys-bot-onebot) | Go + NapCat 可插拔 QQ 机器人，WebUI / PostgreSQL / Docker | Go |
-| [easy-qfnu-wiki-v2](https://github.com/w1ndys/easy-qfnu-wiki-v2) | Easy-QFNU 官方文档 | Python |
+| [blog](https://github.com/w1ndys/blog) | 个人技术博客（Astro + Vercel） | Astro |
+| [astrbot_plugin_qfnu_notice_monitor](https://github.com/w1ndys/astrbot_plugin_qfnu_notice_monitor) | 曲阜师范大学公告监控 AstrBot 插件，支持按会话订阅与多平台推送。 | Python |
+| [easy-qfnu-kjs](https://github.com/w1ndys/easy-qfnu-kjs) | — | Go |
+| [easy-qfnu-kjs-legacy](https://github.com/w1ndys/easy-qfnu-kjs-legacy) | qfnu 查空教室 | Go |
+| [douyin-interest-profile](https://github.com/w1ndys/douyin-interest-profile) | 基于抖音官方 CLI 的个人兴趣画像项目：分析观看、点赞与收藏记录，提供证据追溯、兴趣变化与用户校正。 | — |
+| [dsh-open-locally](https://github.com/w1ndys/dsh-open-locally) | DeepSeek Harness plugin: one header button per open method — 把「在应用中打开」的二级菜单拆成每个应用一个按钮 | JavaScript |
+| [qfnu-library-book](https://github.com/w1ndys/qfnu-library-book) | 曲阜师范大学图书馆预约工具 | Python |
+| [astrbot_plugin_qq_login_guard](https://github.com/w1ndys/astrbot_plugin_qq_login_guard) | AstrBot 插件：QQ 掉登录后自动续二维码并推送到飞书 | Python |
+| [qwen35-neuron-steering](https://github.com/w1ndys/qwen35-neuron-steering) | Qwen3.5-4B neuron steering 复现：L14/N8949 +1 与 L13/N7956 -1 的效果、剂量曲线与对照实验 | Python |
+| [astrbot_plugin_wechat_autoreply](https://github.com/w1ndys/astrbot_plugin_wechat_autoreply) | AstrBot 插件：为微信公众号补回后台那套自动回复（关键词/欢迎语/兜底），规则在 WebUI 管理 | Python |
 
 ### 代表项目
 
 | 项目 | 简介 | Stars |
 | --- | --- | --- |
-| [W1ndysBotFrame](https://github.com/w1ndys/W1ndysBotFrame) | 基于 NapCat + Python 的 QQ 机器人开发底层框架 | ![stars](https://img.shields.io/github/stars/w1ndys/W1ndysBotFrame?style=flat-square) |
-| [ex-cure-skill](https://github.com/w1ndys/ex-cure-skill) | 把回忆蒸馏成可复盘的 AI Skill | ![stars](https://img.shields.io/github/stars/w1ndys/ex-cure-skill?style=flat-square) |
-| [Blog](https://github.com/w1ndys/Blog) | Hexo 个人博客 | ![stars](https://img.shields.io/github/stars/w1ndys/Blog?style=flat-square) |
-| [QQGroupAuardBot](https://github.com/w1ndys/QQGroupAuardBot) | 大学生迎新群群管机器人 | ![stars](https://img.shields.io/github/stars/w1ndys/QQGroupAuardBot?style=flat-square) |
-| [qfnu-courses-grabber-solo-release](https://github.com/w1ndys/qfnu-courses-grabber-solo-release) | QFNU 强智教务抢课脚本（公开发布） | ![stars](https://img.shields.io/github/stars/w1ndys/qfnu-courses-grabber-solo-release?style=flat-square) |
-| [kontext](https://github.com/w1ndys/kontext) | 把项目知识编译成给大模型用的结构化上下文 | ![stars](https://img.shields.io/github/stars/w1ndys/kontext?style=flat-square) |
-| [w1ndysbot](https://github.com/w1ndys/w1ndysbot) | 基于 W1ndysBotFrame 的机器人实例 | ![stars](https://img.shields.io/github/stars/w1ndys/w1ndysbot?style=flat-square) |
-| [easy-qfnu-api-go](https://github.com/w1ndys/easy-qfnu-api-go) | QFNU 校园服务网关：成绩 / 课表 / 公告 / 题库 | ![stars](https://img.shields.io/github/stars/w1ndys/easy-qfnu-api-go?style=flat-square) |
-| [easy-qfnu-xspj](https://github.com/w1ndys/easy-qfnu-xspj) | 强智教务学生评教自动化 | ![stars](https://img.shields.io/github/stars/w1ndys/easy-qfnu-xspj?style=flat-square) |
-| [html-ppt-academic-skill](https://github.com/w1ndys/html-ppt-academic-skill) | 学术答辩 / 组会风格的 HTML PPT Skill | ![stars](https://img.shields.io/github/stars/w1ndys/html-ppt-academic-skill?style=flat-square) |
+| [W1ndysBotFrame](https://github.com/w1ndys/W1ndysBotFrame) | 基于NapCat 和 Python 实现的QQ机器人开发底层框架 | ![stars](https://img.shields.io/github/stars/w1ndys/W1ndysBotFrame?style=flat-square) |
+| [ex-cure-skill](https://github.com/w1ndys/ex-cure-skill) | 回忆的意义不只在于回忆，更重要的是从中复盘经验教训，成为更好的自己。本项目基于 therealXiaomanChu/ex-skill 开发 | ![stars](https://img.shields.io/github/stars/w1ndys/ex-cure-skill?style=flat-square) |
+| [blog-legacy](https://github.com/w1ndys/blog-legacy) | Hexo个人博客 | ![stars](https://img.shields.io/github/stars/w1ndys/blog-legacy?style=flat-square) |
+| [QQGroupAuardBot](https://github.com/w1ndys/QQGroupAuardBot) | 基于W1ndysBotFrame 实现的QQ群群管机器人，专为大学生迎新群打造，致力于维护群内良好环境 | ![stars](https://img.shields.io/github/stars/w1ndys/QQGroupAuardBot?style=flat-square) |
+| [easy-qfnu-wiki-v2](https://github.com/w1ndys/easy-qfnu-wiki-v2) | 「Easy-QFNU官方文档」让你的QFNU更简单~ | ![stars](https://img.shields.io/github/stars/w1ndys/easy-qfnu-wiki-v2?style=flat-square) |
+| [qfnu-courses-grabber-solo-release](https://github.com/w1ndys/qfnu-courses-grabber-solo-release) | QFNU 曲阜师范大学 曲师大 抢课工具脚本 QFNU抢课工具 \| QFNU 抢课脚本 \| 强智教务抢课脚本 \| 强智教务 2017 \| 大学抢课脚本 \| 学院抢课脚本 \| 光速抢课 \| 秒级抢课 | ![stars](https://img.shields.io/github/stars/w1ndys/qfnu-courses-grabber-solo-release?style=flat-square) |
+| [w1ndysbot](https://github.com/w1ndys/w1ndysbot) | 基于 NapCat 和 Python 开发的机器人程序，基于W1ndysBotFrame 开发 | ![stars](https://img.shields.io/github/stars/w1ndys/w1ndysbot?style=flat-square) |
+| [html-ppt-academic-skill](https://github.com/w1ndys/html-ppt-academic-skill) | 一个面向大学生、研究生和高校教师的 HTML PPT Skill，用于生成论文答辩、开题报告、中期答辩、预答辩、组会汇报和学术演讲风格的静态 HTML 幻灯片。 | ![stars](https://img.shields.io/github/stars/w1ndys/html-ppt-academic-skill?style=flat-square) |
+| [kontext](https://github.com/w1ndys/kontext) | 🧠 Kontext 是一个面向 AI 辅助研发场景的 Go 命令行工具。它的目标不是直接帮你写代码，而是先把一个项目的关键知识编译成结构化上下文，供大模型或 AI 编程工具直接消费。 | ![stars](https://img.shields.io/github/stars/w1ndys/kontext?style=flat-square) |
+| [easy-qfnu-xspj](https://github.com/w1ndys/easy-qfnu-xspj) | 曲阜师范大学、强智教务自动化学生评价、学生评教 | ![stars](https://img.shields.io/github/stars/w1ndys/easy-qfnu-xspj?style=flat-square) |
 
 ## 📊 GitHub 统计
 
