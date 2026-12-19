@@ -69,6 +69,8 @@ AstrBot · OneBot · NapCat · SnowLuma · QQ official bot
 
 | 项目 | 简介 | 栈 |
 | --- | --- | --- |
+| [astrbot_plugin_w1ndys_rules](https://github.com/w1ndys/astrbot_plugin_w1ndys_rules) | AstrBot 群规插件：关键词回复、违禁词、欢迎语、入群验证、邀请树。关键词走代码匹配；违禁先触发词再问模型。入群验证私聊交码，不踢人。 | Python |
+| [astrbot_plugin_group_welcome](https://github.com/w1ndys/astrbot_plugin_group_welcome) | — | — |
 | [blog](https://github.com/w1ndys/blog) | 个人技术博客（Astro + Vercel） | Astro |
 | [astrbot_plugin_qfnu_notice_monitor](https://github.com/w1ndys/astrbot_plugin_qfnu_notice_monitor) | 曲阜师范大学公告监控 AstrBot 插件，支持按会话订阅与多平台推送。 | Python |
 | [easy-qfnu-kjs](https://github.com/w1ndys/easy-qfnu-kjs) | — | Go |
@@ -77,8 +79,6 @@ AstrBot · OneBot · NapCat · SnowLuma · QQ official bot
 | [dsh-open-locally](https://github.com/w1ndys/dsh-open-locally) | DeepSeek Harness plugin: one header button per open method — 把「在应用中打开」的二级菜单拆成每个应用一个按钮 | JavaScript |
 | [qfnu-library-book](https://github.com/w1ndys/qfnu-library-book) | 曲阜师范大学图书馆预约工具 | Python |
 | [astrbot_plugin_qq_login_guard](https://github.com/w1ndys/astrbot_plugin_qq_login_guard) | AstrBot 插件：QQ 掉登录后自动续二维码并推送到飞书 | Python |
-| [qwen35-neuron-steering](https://github.com/w1ndys/qwen35-neuron-steering) | Qwen3.5-4B neuron steering 复现：L14/N8949 +1 与 L13/N7956 -1 的效果、剂量曲线与对照实验 | Python |
-| [astrbot_plugin_wechat_autoreply](https://github.com/w1ndys/astrbot_plugin_wechat_autoreply) | AstrBot 插件：为微信公众号补回后台那套自动回复（关键词/欢迎语/兜底），规则在 WebUI 管理 | Python |
 
 ### 代表项目
 
