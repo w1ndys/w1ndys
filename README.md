@@ -69,16 +69,16 @@ AstrBot · OneBot · NapCat · SnowLuma · QQ official bot
 
 | 项目 | 简介 | 栈 |
 | --- | --- | --- |
+| [easy-qfnu-kjs](https://github.com/w1ndys/easy-qfnu-kjs) | — | Go |
+| [easy-qfnu-skill](https://github.com/w1ndys/easy-qfnu-skill) | 曲阜师范大学skill / qfnu skill：面向 AI agents 的曲阜师范大学（QFNU）教务查询 skill 与 CLI，只读查教务处通知、成绩、课表、考试安排、培养方案、预选课与课程推荐。Qufu Normal University (QFNU) read-only campus skill. | Python |
+| [easy-qfnu-xspj](https://github.com/w1ndys/easy-qfnu-xspj) | 曲阜师范大学、强智教务自动化学生评价、学生评教 | TypeScript |
+| [qfnu-library-book](https://github.com/w1ndys/qfnu-library-book) | 曲阜师范大学图书馆预约工具 | Python |
 | [astrbot_plugin_w1ndys_rules](https://github.com/w1ndys/astrbot_plugin_w1ndys_rules) | AstrBot 群规插件：关键词回复、违禁词、欢迎语、入群验证、邀请树。关键词走代码匹配；违禁先触发词再问模型。入群验证私聊交码，不踢人。 | Python |
 | [astrbot_plugin_group_welcome](https://github.com/w1ndys/astrbot_plugin_group_welcome) | — | — |
 | [blog](https://github.com/w1ndys/blog) | 个人技术博客（Astro + Vercel） | Astro |
 | [astrbot_plugin_qfnu_notice_monitor](https://github.com/w1ndys/astrbot_plugin_qfnu_notice_monitor) | 曲阜师范大学公告监控 AstrBot 插件，支持按会话订阅与多平台推送。 | Python |
-| [easy-qfnu-kjs](https://github.com/w1ndys/easy-qfnu-kjs) | — | Go |
 | [easy-qfnu-kjs-legacy](https://github.com/w1ndys/easy-qfnu-kjs-legacy) | qfnu 查空教室 | Go |
 | [douyin-interest-profile](https://github.com/w1ndys/douyin-interest-profile) | 基于抖音官方 CLI 的个人兴趣画像项目：分析观看、点赞与收藏记录，提供证据追溯、兴趣变化与用户校正。 | — |
-| [dsh-open-locally](https://github.com/w1ndys/dsh-open-locally) | DeepSeek Harness plugin: one header button per open method — 把「在应用中打开」的二级菜单拆成每个应用一个按钮 | JavaScript |
-| [qfnu-library-book](https://github.com/w1ndys/qfnu-library-book) | 曲阜师范大学图书馆预约工具 | Python |
-| [astrbot_plugin_qq_login_guard](https://github.com/w1ndys/astrbot_plugin_qq_login_guard) | AstrBot 插件：QQ 掉登录后自动续二维码并推送到飞书 | Python |
 
 ### 代表项目
 
