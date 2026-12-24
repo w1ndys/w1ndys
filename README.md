@@ -90,8 +90,8 @@ AstrBot · OneBot · NapCat · SnowLuma · QQ official bot
 | [QQGroupAuardBot](https://github.com/w1ndys/QQGroupAuardBot) | 基于W1ndysBotFrame 实现的QQ群群管机器人，专为大学生迎新群打造，致力于维护群内良好环境 | ![stars](https://img.shields.io/github/stars/w1ndys/QQGroupAuardBot?style=flat-square) |
 | [easy-qfnu-wiki-v2](https://github.com/w1ndys/easy-qfnu-wiki-v2) | 「Easy-QFNU官方文档」让你的QFNU更简单~ | ![stars](https://img.shields.io/github/stars/w1ndys/easy-qfnu-wiki-v2?style=flat-square) |
 | [qfnu-courses-grabber-solo-release](https://github.com/w1ndys/qfnu-courses-grabber-solo-release) | QFNU 曲阜师范大学 曲师大 抢课工具脚本 QFNU抢课工具 \| QFNU 抢课脚本 \| 强智教务抢课脚本 \| 强智教务 2017 \| 大学抢课脚本 \| 学院抢课脚本 \| 光速抢课 \| 秒级抢课 | ![stars](https://img.shields.io/github/stars/w1ndys/qfnu-courses-grabber-solo-release?style=flat-square) |
-| [w1ndysbot](https://github.com/w1ndys/w1ndysbot) | 基于 NapCat 和 Python 开发的机器人程序，基于W1ndysBotFrame 开发 | ![stars](https://img.shields.io/github/stars/w1ndys/w1ndysbot?style=flat-square) |
 | [html-ppt-academic-skill](https://github.com/w1ndys/html-ppt-academic-skill) | 一个面向大学生、研究生和高校教师的 HTML PPT Skill，用于生成论文答辩、开题报告、中期答辩、预答辩、组会汇报和学术演讲风格的静态 HTML 幻灯片。 | ![stars](https://img.shields.io/github/stars/w1ndys/html-ppt-academic-skill?style=flat-square) |
+| [w1ndysbot](https://github.com/w1ndys/w1ndysbot) | 基于 NapCat 和 Python 开发的机器人程序，基于W1ndysBotFrame 开发 | ![stars](https://img.shields.io/github/stars/w1ndys/w1ndysbot?style=flat-square) |
 | [kontext](https://github.com/w1ndys/kontext) | 🧠 Kontext 是一个面向 AI 辅助研发场景的 Go 命令行工具。它的目标不是直接帮你写代码，而是先把一个项目的关键知识编译成结构化上下文，供大模型或 AI 编程工具直接消费。 | ![stars](https://img.shields.io/github/stars/w1ndys/kontext?style=flat-square) |
 | [easy-qfnu-xspj](https://github.com/w1ndys/easy-qfnu-xspj) | 曲阜师范大学、强智教务自动化学生评价、学生评教 | ![stars](https://img.shields.io/github/stars/w1ndys/easy-qfnu-xspj?style=flat-square) |
 
