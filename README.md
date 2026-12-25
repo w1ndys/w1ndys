@@ -69,10 +69,10 @@ AstrBot · OneBot · NapCat · SnowLuma · QQ official bot
 
 | 项目 | 简介 | 栈 |
 | --- | --- | --- |
+| [easy-qfnu-xspj](https://github.com/w1ndys/easy-qfnu-xspj) | 曲阜师范大学、强智教务自动化学生评价、学生评教 | TypeScript |
 | [easy-qfnu-kjs](https://github.com/w1ndys/easy-qfnu-kjs) | — | Go |
 | [astrbot_plugin_deepseek_status](https://github.com/w1ndys/astrbot_plugin_deepseek_status) | AstrBot 插件：监控并订阅 DeepSeek 官方服务状态 | Python |
 | [easy-qfnu-skill](https://github.com/w1ndys/easy-qfnu-skill) | 曲阜师范大学skill / qfnu skill：面向 AI agents 的曲阜师范大学（QFNU）教务查询 skill 与 CLI，只读查教务处通知、成绩、课表、考试安排、培养方案、预选课与课程推荐。Qufu Normal University (QFNU) read-only campus skill. | Python |
-| [easy-qfnu-xspj](https://github.com/w1ndys/easy-qfnu-xspj) | 曲阜师范大学、强智教务自动化学生评价、学生评教 | TypeScript |
 | [qfnu-library-book](https://github.com/w1ndys/qfnu-library-book) | 曲阜师范大学图书馆预约工具 | Python |
 | [astrbot_plugin_w1ndys_rules](https://github.com/w1ndys/astrbot_plugin_w1ndys_rules) | AstrBot 群规插件：关键词回复、违禁词、欢迎语、入群验证、邀请树。关键词走代码匹配；违禁先触发词再问模型。入群验证私聊交码，不踢人。 | Python |
 | [astrbot_plugin_group_welcome](https://github.com/w1ndys/astrbot_plugin_group_welcome) | — | — |
