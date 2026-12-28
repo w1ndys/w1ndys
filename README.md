@@ -69,6 +69,8 @@ AstrBot · OneBot · NapCat · SnowLuma · QQ official bot
 
 | 项目 | 简介 | 栈 |
 | --- | --- | --- |
+| [astrbot_plugin_qfnu_notice_monitor](https://github.com/w1ndys/astrbot_plugin_qfnu_notice_monitor) | 曲阜师范大学公告监控 AstrBot 插件，支持按会话订阅与多平台推送。 | Python |
+| [easy-qfnu-home](https://github.com/w1ndys/easy-qfnu-home) | 曲奇校园导航 · Easy-QFNU | HTML |
 | [easy-qfnu-xspj](https://github.com/w1ndys/easy-qfnu-xspj) | 曲阜师范大学、强智教务自动化学生评价、学生评教 | TypeScript |
 | [easy-qfnu-kjs](https://github.com/w1ndys/easy-qfnu-kjs) | — | Go |
 | [astrbot_plugin_deepseek_status](https://github.com/w1ndys/astrbot_plugin_deepseek_status) | AstrBot 插件：监控并订阅 DeepSeek 官方服务状态 | Python |
@@ -77,8 +79,6 @@ AstrBot · OneBot · NapCat · SnowLuma · QQ official bot
 | [astrbot_plugin_w1ndys_rules](https://github.com/w1ndys/astrbot_plugin_w1ndys_rules) | AstrBot 群规插件：关键词回复、违禁词、欢迎语、入群验证、邀请树。关键词走代码匹配；违禁先触发词再问模型。入群验证私聊交码，不踢人。 | Python |
 | [astrbot_plugin_group_welcome](https://github.com/w1ndys/astrbot_plugin_group_welcome) | — | — |
 | [blog](https://github.com/w1ndys/blog) | 个人技术博客（Astro + Vercel） | Astro |
-| [astrbot_plugin_qfnu_notice_monitor](https://github.com/w1ndys/astrbot_plugin_qfnu_notice_monitor) | 曲阜师范大学公告监控 AstrBot 插件，支持按会话订阅与多平台推送。 | Python |
-| [easy-qfnu-kjs-legacy](https://github.com/w1ndys/easy-qfnu-kjs-legacy) | qfnu 查空教室 | Go |
 
 ### 代表项目
 
@@ -89,8 +89,8 @@ AstrBot · OneBot · NapCat · SnowLuma · QQ official bot
 | [blog-legacy](https://github.com/w1ndys/blog-legacy) | Hexo个人博客 | ![stars](https://img.shields.io/github/stars/w1ndys/blog-legacy?style=flat-square) |
 | [QQGroupAuardBot](https://github.com/w1ndys/QQGroupAuardBot) | 基于W1ndysBotFrame 实现的QQ群群管机器人，专为大学生迎新群打造，致力于维护群内良好环境 | ![stars](https://img.shields.io/github/stars/w1ndys/QQGroupAuardBot?style=flat-square) |
 | [easy-qfnu-wiki-v2](https://github.com/w1ndys/easy-qfnu-wiki-v2) | 「Easy-QFNU官方文档」让你的QFNU更简单~ | ![stars](https://img.shields.io/github/stars/w1ndys/easy-qfnu-wiki-v2?style=flat-square) |
-| [qfnu-courses-grabber-solo-release](https://github.com/w1ndys/qfnu-courses-grabber-solo-release) | QFNU 曲阜师范大学 曲师大 抢课工具脚本 QFNU抢课工具 \| QFNU 抢课脚本 \| 强智教务抢课脚本 \| 强智教务 2017 \| 大学抢课脚本 \| 学院抢课脚本 \| 光速抢课 \| 秒级抢课 | ![stars](https://img.shields.io/github/stars/w1ndys/qfnu-courses-grabber-solo-release?style=flat-square) |
 | [html-ppt-academic-skill](https://github.com/w1ndys/html-ppt-academic-skill) | 一个面向大学生、研究生和高校教师的 HTML PPT Skill，用于生成论文答辩、开题报告、中期答辩、预答辩、组会汇报和学术演讲风格的静态 HTML 幻灯片。 | ![stars](https://img.shields.io/github/stars/w1ndys/html-ppt-academic-skill?style=flat-square) |
+| [qfnu-courses-grabber-solo-release](https://github.com/w1ndys/qfnu-courses-grabber-solo-release) | QFNU 曲阜师范大学 曲师大 抢课工具脚本 QFNU抢课工具 \| QFNU 抢课脚本 \| 强智教务抢课脚本 \| 强智教务 2017 \| 大学抢课脚本 \| 学院抢课脚本 \| 光速抢课 \| 秒级抢课 | ![stars](https://img.shields.io/github/stars/w1ndys/qfnu-courses-grabber-solo-release?style=flat-square) |
 | [w1ndysbot](https://github.com/w1ndys/w1ndysbot) | 基于 NapCat 和 Python 开发的机器人程序，基于W1ndysBotFrame 开发 | ![stars](https://img.shields.io/github/stars/w1ndys/w1ndysbot?style=flat-square) |
 | [kontext](https://github.com/w1ndys/kontext) | 🧠 Kontext 是一个面向 AI 辅助研发场景的 Go 命令行工具。它的目标不是直接帮你写代码，而是先把一个项目的关键知识编译成结构化上下文，供大模型或 AI 编程工具直接消费。 | ![stars](https://img.shields.io/github/stars/w1ndys/kontext?style=flat-square) |
 | [easy-qfnu-xspj](https://github.com/w1ndys/easy-qfnu-xspj) | 曲阜师范大学、强智教务自动化学生评价、学生评教 | ![stars](https://img.shields.io/github/stars/w1ndys/easy-qfnu-xspj?style=flat-square) |
