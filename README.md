@@ -69,16 +69,16 @@ AstrBot · OneBot · NapCat · SnowLuma · QQ official bot
 
 | 项目 | 简介 | 栈 |
 | --- | --- | --- |
+| [astrbot_plugin_deepseek_status](https://github.com/w1ndys/astrbot_plugin_deepseek_status) | AstrBot 插件：监控并订阅 DeepSeek 官方服务状态 | Python |
+| [astrbot_plugin_openai_status](https://github.com/w1ndys/astrbot_plugin_openai_status) | AstrBot 插件：监控 OpenAI 官方状态页 | Python |
+| [astrbot_plugin_w1ndys_rules](https://github.com/w1ndys/astrbot_plugin_w1ndys_rules) | AstrBot 群规插件：关键词回复、违禁词、欢迎语、入群验证、邀请树。关键词走代码匹配；违禁先触发词再问模型。入群验证私聊交码，不踢人。 | Python |
+| [astrbot_plugin_codex_reset](https://github.com/w1ndys/astrbot_plugin_codex_reset) | 只读轮询 codex-reset.com，把已宣布的 Codex 额度重置推到 WebUI 里开启的 OneBot 群。开关变化会通知该群。 | Python |
+| [easy-qfnu-kjs](https://github.com/w1ndys/easy-qfnu-kjs) | — | Go |
 | [astrbot_plugin_qfnu_notice_monitor](https://github.com/w1ndys/astrbot_plugin_qfnu_notice_monitor) | 曲阜师范大学公告监控 AstrBot 插件，支持按会话订阅与多平台推送。 | Python |
 | [easy-qfnu-home](https://github.com/w1ndys/easy-qfnu-home) | 曲奇校园导航 · Easy-QFNU | HTML |
 | [easy-qfnu-xspj](https://github.com/w1ndys/easy-qfnu-xspj) | 曲阜师范大学、强智教务自动化学生评价、学生评教 | TypeScript |
-| [easy-qfnu-kjs](https://github.com/w1ndys/easy-qfnu-kjs) | — | Go |
-| [astrbot_plugin_deepseek_status](https://github.com/w1ndys/astrbot_plugin_deepseek_status) | AstrBot 插件：监控并订阅 DeepSeek 官方服务状态 | Python |
 | [easy-qfnu-skill](https://github.com/w1ndys/easy-qfnu-skill) | 曲阜师范大学skill / qfnu skill：面向 AI agents 的曲阜师范大学（QFNU）教务查询 skill 与 CLI，只读查教务处通知、成绩、课表、考试安排、培养方案、预选课与课程推荐。Qufu Normal University (QFNU) read-only campus skill. | Python |
 | [qfnu-library-book](https://github.com/w1ndys/qfnu-library-book) | 曲阜师范大学图书馆预约工具 | Python |
-| [astrbot_plugin_w1ndys_rules](https://github.com/w1ndys/astrbot_plugin_w1ndys_rules) | AstrBot 群规插件：关键词回复、违禁词、欢迎语、入群验证、邀请树。关键词走代码匹配；违禁先触发词再问模型。入群验证私聊交码，不踢人。 | Python |
-| [astrbot_plugin_group_welcome](https://github.com/w1ndys/astrbot_plugin_group_welcome) | — | — |
-| [blog](https://github.com/w1ndys/blog) | 个人技术博客（Astro + Vercel） | Astro |
 
 ### 代表项目
 
